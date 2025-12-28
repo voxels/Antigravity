@@ -6,8 +6,11 @@ This directory is the root workspace for Antigravity-assisted development. It is
 
 ### 📂 `projects/`
 
-*Standard Git Repositories*
-Place cloned repositories and new long-term projects here. Each subfolder should be a self-contained project (e.g., `projects/ml-sharp/`).
+*Git Submodules*
+Stable repositories are managed as Git submodules.
+
+- Add new: `git submodule add <url> projects/<name>`
+- Clone all: `git clone --recursive <url>`
 
 ### 🔍 `inquiries/`
 
