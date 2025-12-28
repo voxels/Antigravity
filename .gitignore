@@ -2,6 +2,9 @@
 .DS_Store
 Thumbs.db
 Desktop.ini
+*.swp
+*~
+*:Zone.Identifier
 
 # VS Code
 .vscode/*
@@ -22,7 +25,7 @@ yarn-error.log
 .env
 .env.local
 
-# Python
+# Python / Conda / Jupyter
 __pycache__/
 *.py[cod]
 *$py.class
@@ -30,6 +33,14 @@ venv/
 .venv/
 env/
 .env
+.conda/
+conda-meta/
+*.egg-info/
+dist/
+build/
+.ipynb_checkpoints/
+.coverage
+coverage.xml
 
 # Java
 *.class
