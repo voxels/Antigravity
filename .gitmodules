@@ -1,0 +1,3 @@
+[submodule "projects/ml-sharp"]
+	path = projects/ml-sharp
+	url = https://github.com/apple/ml-sharp

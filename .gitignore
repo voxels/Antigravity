@@ -64,8 +64,6 @@ obj/
 agent/
 
 # Workspace Folders (Ignore content, keep folder)
-projects/*
-!projects/.gitkeep
 experiments/*
 !experiments/.gitkeep
 inquiries/*
